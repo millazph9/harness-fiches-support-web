@@ -1,6 +1,7 @@
 """Adaptateur HTTP de l’assistant des fiches support."""
 
 import json
+import mimetypes
 from dataclasses import dataclass, field
 from threading import Lock
 from uuid import UUID, uuid4
@@ -15,6 +16,7 @@ from assistant.configuration import RACINE, charger_configuration, charger_limit
 
 INTERFACE = RACINE / "web"
 MODULES_NPM = RACINE / "node_modules"
+mimetypes.add_type("text/javascript", ".mjs")
 ERREUR_SERVICE = "Le service d’IA n’a pas pu répondre."
 QUESTION_NON_ENREGISTREE = "La question n’a pas été ajoutée à la conversation : tu peux la renvoyer."
 

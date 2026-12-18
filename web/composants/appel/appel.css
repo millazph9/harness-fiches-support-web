@@ -1,0 +1,26 @@
+@scope (.appel-outil) {
+  :scope {
+    border: 1px solid var(--bordure);
+    border-radius: var(--rayon);
+    padding: var(--espace-3);
+    min-inline-size: 0;
+  }
+
+  summary {
+    cursor: pointer;
+    font-weight: 600;
+  }
+
+  summary:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
+  }
+
+  pre {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    overflow-x: auto;
+    background: var(--surface-discrete);
+    padding: var(--espace-3);
+  }
+}

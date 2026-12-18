@@ -9,6 +9,7 @@
     <link rel="stylesheet" href="/static/composants/formulaire/formulaire.css">
     <link rel="stylesheet" href="/static/composants/conversation/conversation.css">
     <link rel="stylesheet" href="/static/composants/tour/tour.css">
+    <link rel="stylesheet" href="/static/composants/appel/appel.css">
     <script type="importmap">
       {
         "imports": {
@@ -70,6 +71,17 @@
           <span class="attente" aria-hidden="true"><span></span><span></span><span></span></span>
         </div>
       </li>
+    </template>
+    <template id="appel">
+      <details class="appel-outil">
+        <summary class="appel-titre"></summary>
+
+        <p>Arguments :</p>
+        <pre class="appel-arguments"></pre>
+
+        <p>Résultat :</p>
+        <pre class="appel-resultat">En attente…</pre>
+      </details>
     </template>
   </body>
 </html>
